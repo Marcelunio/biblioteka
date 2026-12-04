@@ -18,16 +18,17 @@
         <Label Content="Rok wydania" HorizontalAlignment="Left" Margin="10,157,0,0" VerticalAlignment="Top"/>
         <TextBox Name="Year" HorizontalAlignment="Left" Margin="16,188,0,0" TextWrapping="Wrap" Text="Np. 2024" VerticalAlignment="Top" Width="327" Height="27"/>
         <Label Content="Katgoria ksiązki" HorizontalAlignment="Left" Margin="10,227,0,0" VerticalAlignment="Top"/>
-        <CheckBox Content="Książka dostępna do wypożyczenia" HorizontalAlignment="Left" Margin="16,342,0,0" VerticalAlignment="Top"/>
-        <RadioButton Content="Historia" HorizontalAlignment="Left" Margin="15,293,0,0" VerticalAlignment="Top" GroupName="Category"/>
-        <RadioButton Content="Informatyka" HorizontalAlignment="Left" Margin="16,258,0,0" VerticalAlignment="Top" GroupName="Category"/>
-        <RadioButton Content="Literatura" HorizontalAlignment="Left" Margin="178,258,0,0" VerticalAlignment="Top" GroupName="Category"/>
-        <RadioButton Content="Nauka" HorizontalAlignment="Left" Margin="178,293,0,0" VerticalAlignment="Top" GroupName="Category"/>
+        <CheckBox Name="Available" Content="Książka dostępna do wypożyczenia" HorizontalAlignment="Left" Margin="16,342,0,0" VerticalAlignment="Top"/>
+        <RadioButton Name="Historia" Content="Historia" HorizontalAlignment="Left" Margin="15,293,0,0" VerticalAlignment="Top" GroupName="Category"/>
+        <RadioButton Name="Informatyka" Content="Informatyka" HorizontalAlignment="Left" Margin="16,258,0,0" VerticalAlignment="Top" GroupName="Category"/>
+        <RadioButton Name="Literatura" Content="Literatura" HorizontalAlignment="Left" Margin="178,258,0,0" VerticalAlignment="Top" GroupName="Category"/>
+        <RadioButton Name="Nauka" Content="Nauka" HorizontalAlignment="Left" Margin="178,293,0,0" VerticalAlignment="Top" GroupName="Category"/>
         <Button Name="Add" Content="Dodaj Książkę" HorizontalAlignment="Left" Margin="19,386,0,0" VerticalAlignment="Top" Width="146" Click="Add_Click"/>
         <Button Name="Clear" Content="Wyczyść pola" HorizontalAlignment="Left" Margin="181,386,0,0" VerticalAlignment="Top" Width="156" Click="Clear_Click"/>
         <Label Content="Lista książek" HorizontalAlignment="Left" Margin="362,10,0,0" VerticalAlignment="Top" FontWeight="Bold" FontSize="16"/>
-        <ListBox x:Name="Book_list"  Margin="371,50,35,233" Grid.ColumnSpan="2"/>
-        <Button Name="Delete" Content="Usuń zaznaczone" HorizontalAlignment="Left" Margin="376,220,0,0" VerticalAlignment="Top" Width="173" Grid.ColumnSpan="2"/>
+        <ListBox x:Name="Book_list"  Margin="371,50,35,233" Grid.ColumnSpan="2">
+        </ListBox>
+        <Button Name="Delete" Content="Usuń zaznaczone" HorizontalAlignment="Left" Margin="376,220,0,0" VerticalAlignment="Top" Width="173" Grid.ColumnSpan="2" Click="Delete_Click"/>
         <Button Name="Szczegóły" Content="Pokaż szczegóły" HorizontalAlignment="Left" Margin="88,220,0,0" VerticalAlignment="Top" Width="177" Grid.Column="1" Click="Szczegóły_Click"/>
         <TextBox HorizontalAlignment="Left" Margin="371,293,0,0" TextWrapping="Wrap" Text="Wpisz tytuł lub autora..." VerticalAlignment="Top" Width="327" Height="27" Grid.ColumnSpan="2"/>
         <Label Content="Wyszukiwanie książek" HorizontalAlignment="Left" Margin="371,258,0,0" VerticalAlignment="Top" FontWeight="Bold"/>
